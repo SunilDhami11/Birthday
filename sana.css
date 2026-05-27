@@ -1,0 +1,306 @@
+/* --- CYBERPUNK POP ROMANCE THEME --- */
+:root {
+    --bright-neon: #ff0055;
+    --cyan: #00f0ff;
+    --dark-matte: #121214;
+    --card-bg: #1c1c21;
+    --text-white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--dark-matte);
+    color: var(--text-white);
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- STAGE 1: GATEKEEPER LOCK SCREEN --- */
+.gate-screen {
+    position: fixed;
+    top:0; left:0; width: 100vw; height: 100vh;
+    background: radial-gradient(circle, #25010c 0%, #0c0c0e 100%);
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.gate-screen.active {
+    display: flex;
+}
+
+.lock-box {
+    background: var(--card-bg);
+    padding: 40px;
+    border-radius: 20px;
+    border: 2px solid var(--bright-neon);
+    box-shadow: 0 0 30px rgba(255, 0, 85, 0.3);
+    max-width: 450px;
+    width: 100%;
+}
+
+.lock-box h2 {
+    font-family: 'Bungee', sans-serif;
+    color: var(--bright-neon);
+    margin-bottom: 15px;
+}
+
+.hint {
+    font-size: 0.85rem;
+    color: #888;
+    margin: 15px 0;
+}
+
+.input-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.input-row input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background: #000;
+    color: #fff;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.input-row button {
+    background: var(--bright-neon);
+    border: none;
+    color: white;
+    padding: 0 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+.input-row button:hover { transform: scale(1.05); }
+
+.error-msg {
+    color: #ff3333;
+    font-size: 0.9rem;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* --- MAIN LAYOUT APPLICATION --- */
+.main-wrapper.hidden { display: none; }
+
+.neon-header {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(180deg, #25020d 0%, var(--dark-matte) 100%);
+}
+
+.glitch-text {
+    font-family: 'Bungee', sans-serif;
+    font-size: 3.5rem;
+    color: #fff;
+    text-shadow: 0 0 10px var(--bright-neon), 0 0 20px var(--bright-neon);
+}
+
+.sub {
+    color: var(--cyan);
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+
+/* --- STAGE 2: HIGH ENERGY HEART CLICKER GAME --- */
+.game-container {
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    background: var(--card-bg);
+    max-width: 550px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    border: 1px solid #2d2d35;
+}
+
+.card h2 { margin-bottom: 10px; font-size: 1.4rem;}
+.card p { color: #aaa; font-size: 0.95rem; margin-bottom: 25px;}
+
+.game-box {
+    background: #111115;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 20px;
+}
+
+.giant-heart {
+    font-size: 5rem;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    display: inline-block;
+    margin-bottom: 15px;
+    filter: drop-shadow(0 0 15px rgba(255,0,85,0.4));
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.stat-highlight {
+    color: var(--cyan);
+    font-size: 1.3rem;
+}
+
+#startBtn {
+    width: 100%;
+    padding: 15px;
+    background: var(--bright-neon);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+/* --- SURPRISE STAGE LOCK SYSTEM (BLUR ARCHITECTURE) --- */
+.blur-locked {
+    position: relative;
+    filter: blur(8px);
+    pointer-events: none;
+    opacity: 0.3;
+    transition: all 0.8s ease;
+}
+
+.lock-overlay {
+    position: absolute;
+    top:0; left:0; width:100%; height:100%;
+    background: rgba(0,0,0,0.4);
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.lock-overlay span {
+    background: #000;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    border: 1px solid #333;
+    letter-spacing: 1px;
+}
+
+/* --- STAGE 3: CINEMA THEATER --- */
+.video-section {
+    padding: 80px 0;
+}
+.section-title {
+    font-family: 'Bungee', sans-serif;
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 35px;
+    color: #fff;
+}
+.cinema-frame {
+    max-width: 800px;
+    margin: 0 auto;
+    border: 4px solid #2d2d35;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+}
+.cinema-frame video { width: 100%; display: block; }
+
+/* --- STAGE 4: HOVER REVEAL PHOTO GRID --- */
+.gallery-section {
+    padding: 80px 0;
+    background: #17171c;
+}
+.subtitle { text-align: center; color: var(--cyan); margin-top: -25px; margin-bottom: 40px; font-weight: bold;}
+
+.scratch-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.scratch-card {
+    background: white;
+    padding: 12px 12px 35px 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    position: relative;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.scratch-card img {
+    width: 100%; height: 220px;
+    object-fit: cover;
+}
+
+/* The dark scratch code block layer */
+.scratch-cover {
+    position: absolute;
+    top: 12px; left: 12px;
+    width: calc(100% - 24px);
+    height: 220px;
+    background: #25252b;
+    color: #777;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    border-radius: 2px;
+}
+
+/* When she hovers, the scratch cover melts away dynamically */
+.scratch-card:hover .scratch-cover {
+    opacity: 0;
+    transform: scale(0.8);
+    pointer-events: none;
+}
+
+.caption {
+    color: #333;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+    font-size: 0.95rem;
+}
+
+/* --- FOOTER --- */
+footer {
+    text-align: center;
+    padding: 60px 20px;
+    color: #555;
+    font-weight: bold;
+}
+
+@media(max-width: 600px) {
+    .glitch-text { font-size: 2.2rem; }
+    .lock-box { padding: 25px; }
+}

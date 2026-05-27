@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mine sana's Birthday🕵️‍♀️❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="sana.css">
+</head>
+<body>
+
+    <div id="stage-lock" class="gate-screen active">
+        <div class="lock-box">
+            <h2>ACCESS DENIED 🛑</h2>
+            <p>This website is classified and reserved strictly for the prettiest girl alive.</p>
+            <p class="hint"><strong>Hint: <strong style="color: lightgreen;">What is your man's favourite food??🤭😋🤤</strong></strong></p>
+            <div class="input-row">
+                <input type="text" id="passwordInput" placeholder="Enter password...">
+                <button onclick="checkPassword()">UNLOCK</button>
+            </div>
+            <p id="lockError" class="error-msg"></p>
+        </div>
+    </div>
+
+    <div id="main-content" class="main-wrapper hidden">
+        
+        <header class="neon-header">
+            <h1 class="glitch-text" data-text="HAPPY BIRTHDAY!">HAPPY BIRTHDAY!</h1>
+            <p class="sub">Mission Status: Unlocked. <br> Let's celebrate your special day!😘🎉 <br> <strong><strong style="color: red;">HAPPIEST BIRTHDAY..!</strong> to the most importent and beautiful girl whom I ever mate.❣️🍰🎂 Tw mero life ko sab vanda pyaro ra baccha jasto manxe hos jaslai ma yo duniya maa sav vanda badi maya garxu ra gumauna bata daraunxu🥹🥺❣️. aaja tero birthday so 1 year aajai mature vayis congraluations👏🎉🥰. and i promise you today i love you for ever and i will be at your side for ever soo don't ever have a fear of loosing me🤗😘. Enjoy your special day bebe😘❣️🍰🎁🎉🎈. <br> <strong style="color: red;" >Aba baki wish her harami lekheko wish matra kati padxes🤭🥰😘❣️🤭</strong> </strong></p>
+        </header>
+
+        <section class="game-container">
+            <div class="card">
+                <h2>CHALLENGE #1: Agadi badna ko lagi <strong style="color: red;">challenge</strong> pura garnu hos😁🤭😘</h2>
+                <p style="color: lightgreen;">Click the heart as fast as you can to hit <strong style="color: red;">**10 clicks**</strong> before the time runs out, or the video remains locked!🤭😏😏😏</p>
+                
+                <div class="game-box">
+                    <div id="gameHeart" class="giant-heart" onclick="tapHeart()">❤️</div>
+                    <div class="stats">
+                        <div>Score: <span id="scoreVal" class="stat-highlight">0</span>/10</div>
+                        <div>Time Left: <span id="timerVal" class="stat-highlight">10</span>s</div>
+                    </div>
+                </div>
+                <button id="startBtn" onclick="startGame()">START CHALLENGE</button>
+            </div>
+        </section>
+
+        <section id="videoStage" class="video-section blur-locked">
+            <div class="lock-overlay" id="videoOverlay">
+                <span>🔒 Complete the Challenge Above to Play Video</span>
+            </div>
+            <div class="container">
+                <h2 class="section-title">Our Love🎬😁❤️😘🎬</h2>
+                <div class="cinema-frame">
+                    <video id="birthdayVideo" controls>
+                        <source src="fucchu.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+        </section>
+
+        <section id="galleryStage" class="gallery-section blur-locked">
+            <div class="lock-overlay" id="galleryOverlay">
+                <span>🔒 Hamro ramailo pal haru herna <strong style="color: red;">paila video hernuhos😘🤪😁</strong></span>
+            </div>
+            <div class="container">
+                <h2 class="section-title">Scratch to Reveal Our Moments 😘😏</h2>
+                <p class="subtitle"> Drag your finger over the black area to clean them...!😁❣️</p>
+                
+                <div class="scratch-grid">
+                    <div class="scratch-card">
+                        <img src="5.jpg" alt="Memory">
+                        <div class="scratch-cover">Hover to Reveal ✨</div>
+                        <div class="caption">Yaad xa yo din plan nai tiyena tai pani soyambu pugeu hami😅😁🥰</div>
+                    </div>
+                    <div class="scratch-card">
+                        <img src="4.jpg" alt="Memory">
+                        <div class="scratch-cover">Hover to Reveal ✨</div>
+                        <div class="caption">Ma lai yesto photo man parxa vanera taile jani jani jiskako hehe🤭💕</div>
+                    </div>
+                    <div class="scratch-card">
+                        <img src="3.jpg" alt="Memory">
+                        <div class="scratch-cover">Hover to Reveal ✨</div>
+                        <div class="caption">Maile na gar vanda k vota tw lai maan parxa soo garxu vandai jhan jahn jiskeko yaad xa?🤭😘</div>
+                    </div>
+                    <div class="scratch-card">
+                        <img src="1.jpg" alt="Memory">
+                        <div class="scratch-cover">Hover to Reveal ✨</div>
+                        <div class="caption">Rati Video call maa tw suteko bela tw lai herdai ma kati dherai khusi vako😁😅❣️</div>
+                    </div>
+                    <div class="scratch-card">
+                        <img src="8.jpg" alt="Memory">
+                        <div class="scratch-cover">Hover to Reveal ✨</div>
+                        <div class="caption">Tero cover maa mero photo dekhera ma makkhai tiye 🤭🫣</div>
+                    </div>
+                    <div class="scratch-card">
+                        <img src="11.jpg" alt="Memory">
+                        <div class="scratch-cover">Hover to Reveal ✨</div>
+                        <div class="caption">Ma laai aajai yaad aauxa ma bidesh aauda ko hamro yo nyano hug🥺🥺❣️</div>
+                    </div>
+                    <div class="scratch-card">
+                        <img src="6.jpg" alt="Memory">
+                        <div class="scratch-cover">Hover to Reveal ✨</div>
+                        <div class="caption">Taile yo funny filter maa chuppa wala video send garda maile na batai SS save gareko🫣🤭🤭</div>
+                    </div>
+                    <div class="scratch-card">
+                        <img src="9.jpg" alt="Memory">
+                        <div class="scratch-cover">Hover to Reveal ✨</div>
+                        <div class="caption">sadai jiskera pic send gareko hera na meri baccha jasti fucchu le 😁😘😘💕</div>
+                    </div>
+                    <div class="scratch-card">
+                        <img src="7.jpg" alt="Memory">
+                        <div class="scratch-cover">Hover to Reveal ✨</div>
+                        <div class="caption">Ma risaauda taile kaam bich maa xodera ma lai chuppa dina bahira sidi maa aaayera chuppa dida ko pic❣️👌😁</div>
+                    </div>
+                    <div class="scratch-card">
+                        <img src="12.jpg" alt="Memory">
+                        <div class="scratch-cover">Hover to Reveal ✨</div>
+                        <div class="caption">Maile naai vanda vanda jabarjasti mero mukh maa face mask layera khusi vako this yo din hehe😁😅😅💕</div>
+                    </div>
+                    <div class="scratch-card">
+                        <img src="2.jpg" alt="Memory">
+                        <div class="scratch-cover">Hover to Reveal ✨</div>
+                        <div class="caption">Ma bidesh aaudai vayera unexpectedly hami ghumna gako din kati khusi them sangai🥺💕❣️🥰</div>
+                    </div>
+                    <div class="scratch-card">
+                        <img src="10.jpg" alt="Memory">
+                        <div class="scratch-cover">Hover to Reveal ✨</div>
+                        <div class="caption">hehe taile AI bata banako photo herda kasto ramro lagyo sangai vako jasto feel hunxa.🥺😘😘❣️</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p> Finally Birthday Mission Pura vayo😁🥰. I love soooo much meri fucchu😘😘💞💝. <br> <strong style="color: purple;" >Sorry la bebe yeti mehanat garako maa.😁🤭🤭</strong> <br> <strong style="color: red;" >LOVE YOU SOOO MUCH....!😘❣️😘</strong>
+        </footer>
+
+    </div>
+
+    <script>
+        // Stage 1: Passcode Verification 
+        // TIP: Change 'baby' below to whatever password you want!
+        function checkPassword() {
+            const input = document.getElementById('passwordInput').value.trim().toLowerCase();
+            const error = document.getElementById('lockError');
+            
+            if(input === 'mine biralo' || input === 'love') {
+                document.getElementById('stage-lock').classList.remove('active');
+                document.getElementById('main-content').classList.remove('hidden');
+            } else {
+                error.innerText = "❌ Incorrect! Try a special code, nickname, or word.";
+            }
+        }
+
+        // Stage 2: Fast-Paced Heart Clicker Game
+        let score = 0;
+        let timeLeft = 5;
+        let gameActive = false;
+        let timerInterval;
+
+        function startGame() {
+            if(gameActive) return;
+            score = 0;
+            timeLeft = 5;
+            gameActive = true;
+            document.getElementById('scoreVal').innerText = score;
+            document.getElementById('timerVal').innerText = timeLeft;
+            document.getElementById('startBtn').innerText = "CLICK THE HEART!";
+            
+            timerInterval = setInterval(() => {
+                timeLeft--;
+                document.getElementById('timerVal').innerText = timeLeft;
+                
+                if(timeLeft <= 0) {
+                    clearInterval(timerInterval);
+                    gameActive = false;
+                    checkGameOutcome();
+                }
+            }, 1000);
+        }
+
+        function tapHeart() {
+            if(!gameActive) return;
+            score++;
+            document.getElementById('scoreVal').innerText = score;
+            
+            // Add a fun quick scaling pop effect on click
+            const heart = document.getElementById('gameHeart');
+            heart.style.transform = 'scale(1.4)';
+            setTimeout(() => heart.style.transform = 'scale(1)', 80);
+
+            if(score >= 10) {
+                clearInterval(timerInterval);
+                gameActive = false;
+                unlockVideoSection();
+            }
+        }
+
+        function checkGameOutcome() {
+            if(score < 10) {
+                document.getElementById('startBtn').innerText = "TRY AGAIN! 🔄";
+            }
+        }
+
+        function unlockVideoSection() {
+            document.getElementById('startBtn').innerText = "CHALLENGE PASSED ✅";
+            document.getElementById('startBtn').style.background = "#2ec4b6";
+            document.getElementById('videoStage').classList.remove('blur-locked');
+            document.getElementById('videoOverlay').style.display = 'none';
+        }
+
+        // Stage 3 to 4: Unlock Gallery via watching video
+        const vid = document.getElementById('birthdayVideo');
+        vid.onplay = function() {
+            // Unlocks gallery as soon as she starts interacting with the video message
+            document.getElementById('galleryStage').classList.remove('blur-locked');
+            document.getElementById('galleryOverlay').style.display = 'none';
+        };
+    </script>
+</body>
+</html>
